@@ -1,10 +1,14 @@
 # dev-verify-cli v1.3
 
+[![CI](https://github.com/ryu-daehyun82/dev-verify-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/ryu-daehyun82/dev-verify-cli/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+**한국어** | [English](README.en.md)
+
 Python 3.11 표준 라이브러리로 구현한 로컬 개발검증 CLI다. 후보 파일, 동결 오라클,
 실제 pytest 관측과 승인 근거를 해시로 묶어 SQLite에 보관한다. 검증 실행에는 pytest가 설치된 Python이 필요하다.
 소스 디렉터리에서도 실행할 수 있으며 검증 과정에 네트워크 연결은 필요하지 않다.
-
-[English](README.en.md)
 
 ## 왜 필요한가
 
@@ -145,6 +149,14 @@ OS 샌드박스를 제공하지 않는다. AST/라인 규칙은 명시된 약화
 직접 교체하거나 트리거를 제거할 권한을 가진 사용자를 막는 외부 신뢰 저장소는 아니다.
 검사 전후 비교로 변경을 탐지하지만 적대적인 동시 파일 교체에 대한 원자적 파일시스템
 격리는 제공하지 않는다. 이런 한계는 운영 배포·인증·격리 완료를 뜻하지 않는다.
+
+## 관련 프로젝트
+
+| 저장소 | 설명 |
+|---|---|
+| [`dev-verify-core`](https://github.com/ryu-daehyun82/dev-verify-core) | AST 분석·FTS5 검색·Logic IR 시뮬레이션·FastAPI 경계를 포함한 전체 검증 코어 (별도 패키지) |
+| [`aica-orchestrator`](https://github.com/ryu-daehyun82/aica-orchestrator) | 서명 허가·예산 예약·멱등 추론 기반 AI 실행 통제 및 하이브리드 라우팅 커널 |
+| [`llm-safety-guard`](https://github.com/ryu-daehyun82/llm-safety-guard) | 다층 LLM 방어 가드 · 불변 헌법 정책 엔진 · WriteGate · Context Trust Gate |
 
 ## 라이선스
 
