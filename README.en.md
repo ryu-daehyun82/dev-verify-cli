@@ -1,6 +1,10 @@
 # dev-verify-cli v1.3
 
-[한국어](README.md)
+[![CI](https://github.com/ryu-daehyun82/dev-verify-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/ryu-daehyun82/dev-verify-cli/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+[한국어](README.md) | **English**
 
 A local development verification CLI built with the Python standard library. It binds
 candidate files, frozen oracle tests, actual pytest observations and approval evidence
@@ -107,6 +111,14 @@ checks cannot prove the absence of every semantic weakening and may reject asser
 replacement conservatively. SQLite triggers do not protect against a user who can
 replace the database or remove its triggers. Before/after hashing is not atomic
 filesystem isolation against hostile concurrent replacement.
+
+## Related Projects
+
+| Repository | Role |
+|---|---|
+| [`dev-verify-core`](https://github.com/ryu-daehyun82/dev-verify-core) | Standalone verification core with AST analysis, FTS5 RAG, Logic IR simulation and FastAPI boundary |
+| [`aica-orchestrator`](https://github.com/ryu-daehyun82/aica-orchestrator) | AI execution governance kernel with signed permits, bounded budgets and guarded runners |
+| [`llm-safety-guard`](https://github.com/ryu-daehyun82/llm-safety-guard) | Multi-layer LLM safety guards, constitution policy engine, WriteGate and Context Trust Gate |
 
 ## License
 
